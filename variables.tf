@@ -344,6 +344,12 @@ variable "install_dependencies" {
   default = true
 }
 
+variable "apt_automated_updates" {
+  description = "Whether to automatically update apt dependencies (including postgres). "
+  type        = bool
+  default     = false
+}
+
 variable "running" {
   description = "Whether the server should be running or stopped"
   type        = bool
